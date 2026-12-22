@@ -4,8 +4,6 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Development Practices
 
-**Always use TDD (test-driven development) when implementing code.** Use the `/tdd` skill for the red-green-refactor loop: write a failing test first, implement just enough to make it pass, then refactor. This applies to new features, bug fixes, and refactors alike.
-
 **Visually verify every user-visible change.** Follow the project-local `visual-verification` skill in `.agents/skills/visual-verification/SKILL.md`. Run the affected Playwright journey, generate desktop/mobile evidence with `npm run test:e2e:visual`, and open the relevant PNGs before declaring the work complete.
 
 ## Commands
